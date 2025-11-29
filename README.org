@@ -1,0 +1,11 @@
+#+title: as-hs
+
+=as-hs= is AeroSpace bindings using Hammerspoon.
+
+* Install
+
+copy =aerospace= directory to =${HOME}/.hammerspoon= and copy and paste contents of =example.lua=.
+
+* GUI
+
+[[file:docs/bar.png]]
